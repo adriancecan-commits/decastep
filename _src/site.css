@@ -189,9 +189,10 @@ footer span{margin-right:auto}
  .cap{width:auto}.cap .yr{font-size:clamp(4.6rem,25vw,10rem)}.cap .yr.w{font-size:clamp(3rem,16vw,7rem)}.cap .what{margin-top:12px}
  .hint{display:none}
  .goals{left:0;right:0;bottom:0;padding:14px var(--gut) 22px}.flat .goals{padding:0}
- .day .goals{background:#DCCFAE}
+ .day .goals{background:rgba(220,207,174,.9)}
  html:not(.flat) .climb:not(.up) .goals{opacity:0;visibility:hidden}
- .intro .lead{margin:16px 0 20px}
+ .intro h1{font-size:clamp(1.8rem,8.4vw,4rem);line-height:1.04}
+ .intro .lead{margin:14px 0 18px}
 }
 @media(max-width:560px){.lang .full{display:none}.lang .code{display:inline}.trio{grid-template-columns:1fr}.trio>div{min-height:470px}th,td{padding:13px 10px}thead th{font-size:1rem}.goals button{padding:9px 11px;font-size:.92rem}.brand{font-size:1rem}.lang summary{font-size:.95rem}.get{padding:8px 11px;font-size:.92rem}}
 @media(max-width:360px){.brand span{display:none}table{font-size:.88rem}td{font-size:.95rem}th,td{padding:12px 7px}}
