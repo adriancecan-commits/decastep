@@ -14,727 +14,6 @@
    "es": "%@ movidas a hoy",
    "ru": "%@ — перенесено на сегодня"
   },
-  "Adaugă": {
-   "en": "Add",
-   "de": "Hinzufügen",
-   "fr": "Ajouter",
-   "es": "Añadir",
-   "ru": "Добавить"
-  },
-  "Anulează": {
-   "en": "Cancel",
-   "de": "Abbrechen",
-   "fr": "Annuler",
-   "es": "Cancelar",
-   "ru": "Отмена"
-  },
-  "Arhivă": {
-   "en": "Archive",
-   "de": "Archiv",
-   "fr": "Archives",
-   "es": "Archivo",
-   "ru": "Архив"
-  },
-  "Azi": {
-   "en": "Today",
-   "de": "Heute",
-   "fr": "Aujourd’hui",
-   "es": "Hoy",
-   "ru": "Сегодня"
-  },
-  "Bani": {
-   "en": "Money",
-   "de": "Geld",
-   "fr": "Argent",
-   "es": "Dinero",
-   "ru": "Деньги"
-  },
-  "Carieră": {
-   "en": "Career",
-   "de": "Beruf",
-   "fr": "Carrière",
-   "es": "Carrera",
-   "ru": "Карьера"
-  },
-  "Coș de gunoi": {
-   "en": "Trash",
-   "de": "Papierkorb",
-   "fr": "Corbeille",
-   "es": "Papelera",
-   "ru": "Корзина"
-  },
-  "Coșul e gol.": {
-   "en": "Trash is empty.",
-   "de": "Papierkorb ist leer.",
-   "fr": "La corbeille est vide.",
-   "es": "La papelera está vacía.",
-   "ru": "Корзина пуста."
-  },
-  "Căutare": {
-   "en": "Search",
-   "de": "Suche",
-   "fr": "Recherche",
-   "es": "Búsqueda",
-   "ru": "Поиск"
-  },
-  "Dată": {
-   "en": "Date",
-   "de": "Datum",
-   "fr": "Date",
-   "es": "Fecha",
-   "ru": "Дата"
-  },
-  "De făcut": {
-   "en": "To do",
-   "de": "Offen",
-   "fr": "À faire",
-   "es": "Por hacer",
-   "ru": "Сделать"
-  },
-  "Domeniu": {
-   "en": "Life area",
-   "de": "Bereich",
-   "fr": "Domaine",
-   "es": "Área",
-   "ru": "Область"
-  },
-  "Domeniu nou": {
-   "en": "New life area",
-   "de": "Neuer Bereich",
-   "fr": "Nouveau domaine",
-   "es": "Nueva área",
-   "ru": "Новая область"
-  },
-  "Dosar": {
-   "en": "Folder",
-   "de": "Ordner",
-   "fr": "Dossier",
-   "es": "Carpeta",
-   "ru": "Папка"
-  },
-  "Dosar nou": {
-   "en": "New folder",
-   "de": "Neuer Ordner",
-   "fr": "Nouveau dossier",
-   "es": "Nueva carpeta",
-   "ru": "Новая папка"
-  },
-  "Dosar principal": {
-   "en": "Main folder",
-   "de": "Hauptordner",
-   "fr": "Dossier principal",
-   "es": "Carpeta principal",
-   "ru": "Главная папка"
-  },
-  "Dosare": {
-   "en": "Folders",
-   "de": "Ordner",
-   "fr": "Dossiers",
-   "es": "Carpetas",
-   "ru": "Папки"
-  },
-  "Dosare arhivate": {
-   "en": "Archived folders",
-   "de": "Archivierte Ordner",
-   "fr": "Dossiers archivés",
-   "es": "Carpetas archivadas",
-   "ru": "Папки в архиве"
-  },
-  "Dosare legate": {
-   "en": "Linked folders",
-   "de": "Verknüpfte Ordner",
-   "fr": "Dossiers liés",
-   "es": "Carpetas vinculadas",
-   "ru": "Связанные папки"
-  },
-  "Dosarul e gol.": {
-   "en": "The folder is empty.",
-   "de": "Der Ordner ist leer.",
-   "fr": "Le dossier est vide.",
-   "es": "La carpeta está vacía.",
-   "ru": "Папка пуста."
-  },
-  "Duplică": {
-   "en": "Duplicate",
-   "de": "Duplizieren",
-   "fr": "Dupliquer",
-   "es": "Duplicar",
-   "ru": "Дублировать"
-  },
-  "Durată": {
-   "en": "Duration",
-   "de": "Dauer",
-   "fr": "Durée",
-   "es": "Duración",
-   "ru": "Длительность"
-  },
-  "Editează": {
-   "en": "Edit",
-   "de": "Bearbeiten",
-   "fr": "Modifier",
-   "es": "Editar",
-   "ru": "Изменить"
-  },
-  "Editează dosarul": {
-   "en": "Edit folder",
-   "de": "Ordner bearbeiten",
-   "fr": "Modifier le dossier",
-   "es": "Editar carpeta",
-   "ru": "Изменить папку"
-  },
-  "Etape": {
-   "en": "Stages",
-   "de": "Etappen",
-   "fr": "Étapes",
-   "es": "Etapas",
-   "ru": "Этапы"
-  },
-  "Etapă": {
-   "en": "Stage",
-   "de": "Etappe",
-   "fr": "Étape",
-   "es": "Etapa",
-   "ru": "Этап"
-  },
-  "Etichete": {
-   "en": "Tags",
-   "de": "Tags",
-   "fr": "Étiquettes",
-   "es": "Etiquetas",
-   "ru": "Метки"
-  },
-  "Familie": {
-   "en": "Family",
-   "de": "Familie",
-   "fr": "Famille",
-   "es": "Familia",
-   "ru": "Семья"
-  },
-  "Făcut": {
-   "en": "Done",
-   "de": "Erledigt",
-   "fr": "Fait",
-   "es": "Hecho",
-   "ru": "Готово"
-  },
-  "Făcute": {
-   "en": "Done",
-   "de": "Erledigt",
-   "fr": "Faites",
-   "es": "Hechas",
-   "ru": "Сделано"
-  },
-  "Fără": {
-   "en": "None",
-   "de": "Keine",
-   "fr": "Aucune",
-   "es": "Ninguna",
-   "ru": "Нет"
-  },
-  "Fără dată": {
-   "en": "No date",
-   "de": "Ohne Datum",
-   "fr": "Sans date",
-   "es": "Sin fecha",
-   "ru": "Без даты"
-  },
-  "Fără durată": {
-   "en": "No duration",
-   "de": "Ohne Dauer",
-   "fr": "Sans durée",
-   "es": "Sin duración",
-   "ru": "Без длительности"
-  },
-  "Fără memento": {
-   "en": "No reminder",
-   "de": "Keine Erinnerung",
-   "fr": "Pas de rappel",
-   "es": "Sin aviso",
-   "ru": "Без напоминания"
-  },
-  "Fără obiectiv": {
-   "en": "No goal",
-   "de": "Ohne Ziel",
-   "fr": "Sans objectif",
-   "es": "Sin objetivo",
-   "ru": "Без цели"
-  },
-  "Fără titlu": {
-   "en": "Untitled",
-   "de": "Ohne Titel",
-   "fr": "Sans titre",
-   "es": "Sin título",
-   "ru": "Без названия"
-  },
-  "Ieri": {
-   "en": "Yesterday",
-   "de": "Gestern",
-   "fr": "Hier",
-   "es": "Ayer",
-   "ru": "Вчера"
-  },
-  "Inbox gol.": {
-   "en": "Inbox is empty.",
-   "de": "Eingang ist leer.",
-   "fr": "Boîte de réception vide.",
-   "es": "La entrada está vacía.",
-   "ru": "«Входящие» пусты."
-  },
-  "Leagă un dosar": {
-   "en": "Link a folder",
-   "de": "Ordner verknüpfen",
-   "fr": "Associer un dossier",
-   "es": "Vincular una carpeta",
-   "ru": "Связать папку"
-  },
-  "Liber": {
-   "en": "Free",
-   "de": "Frei",
-   "fr": "Libre",
-   "es": "Libre",
-   "ru": "Свободно"
-  },
-  "Limba aplicației": {
-   "en": "App language",
-   "de": "App-Sprache",
-   "fr": "Langue de l’app",
-   "es": "Idioma de la app",
-   "ru": "Язык приложения"
-  },
-  "Mare": {
-   "en": "High",
-   "de": "Hoch",
-   "fr": "Haute",
-   "es": "Alta",
-   "ru": "Высокий"
-  },
-  "Medie": {
-   "en": "Medium",
-   "de": "Mittel",
-   "fr": "Moyenne",
-   "es": "Media",
-   "ru": "Средний"
-  },
-  "Memento": {
-   "en": "Reminder",
-   "de": "Erinnerung",
-   "fr": "Rappel",
-   "es": "Aviso",
-   "ru": "Напоминание"
-  },
-  "Mică": {
-   "en": "Low",
-   "de": "Niedrig",
-   "fr": "Basse",
-   "es": "Baja",
-   "ru": "Низкий"
-  },
-  "Mutată în coș": {
-   "en": "Moved to Trash",
-   "de": "In den Papierkorb verschoben",
-   "fr": "Placée dans la corbeille",
-   "es": "Movida a la papelera",
-   "ru": "Перемещено в корзину"
-  },
-  "Mută toate pe azi": {
-   "en": "Move all to today",
-   "de": "Alle auf heute",
-   "fr": "Tout déplacer à aujourd’hui",
-   "es": "Mover todas a hoy",
-   "ru": "Перенести все на сегодня"
-  },
-  "Mâine": {
-   "en": "Tomorrow",
-   "de": "Morgen",
-   "fr": "Demain",
-   "es": "Mañana",
-   "ru": "Завтра"
-  },
-  "Nimic găsit.": {
-   "en": "Nothing found.",
-   "de": "Nichts gefunden.",
-   "fr": "Rien trouvé.",
-   "es": "No se encontró nada.",
-   "ru": "Ничего не найдено."
-  },
-  "Notiță nouă": {
-   "en": "New note",
-   "de": "Neue Notiz",
-   "fr": "Nouvelle note",
-   "es": "Nueva nota",
-   "ru": "Новая заметка"
-  },
-  "Nume": {
-   "en": "Name",
-   "de": "Name",
-   "fr": "Nom",
-   "es": "Nombre",
-   "ru": "Название"
-  },
-  "Obiectiv": {
-   "en": "Goal",
-   "de": "Ziel",
-   "fr": "Objectif",
-   "es": "Objetivo",
-   "ru": "Цель"
-  },
-  "Obiective": {
-   "en": "Goals",
-   "de": "Ziele",
-   "fr": "Objectifs",
-   "es": "Objetivos",
-   "ru": "Цели"
-  },
-  "Oră": {
-   "en": "Time",
-   "de": "Uhrzeit",
-   "fr": "Heure",
-   "es": "Hora",
-   "ru": "Время"
-  },
-  "Pas nou": {
-   "en": "New step",
-   "de": "Neuer Schritt",
-   "fr": "Nouveau pas",
-   "es": "Nuevo paso",
-   "ru": "Новый шаг"
-  },
-  "Pași": {
-   "en": "Steps",
-   "de": "Schritte",
-   "fr": "Pas",
-   "es": "Pasos",
-   "ru": "Шаги"
-  },
-  "Pe ani": {
-   "en": "By year",
-   "de": "Nach Jahren",
-   "fr": "Par année",
-   "es": "Por años",
-   "ru": "По годам"
-  },
-  "Pe domenii": {
-   "en": "By area",
-   "de": "Nach Bereichen",
-   "fr": "Par domaine",
-   "es": "Por áreas",
-   "ru": "По областям"
-  },
-  "Premium are cel mult %@ domenii în planul pe 10 ani.": {
-   "en": "Premium has up to %@ life areas in the 10-year plan.",
-   "de": "Premium hat bis zu %@ Bereiche im 10-Jahres-Plan.",
-   "fr": "Premium comprend jusqu’à %@ domaines dans le plan sur 10 ans.",
-   "es": "Premium tiene hasta %@ áreas en el plan a 10 años.",
-   "ru": "В Premium до %@ областей в плане на 10 лет."
-  },
-  "Premium are cel mult %@ dosare principale.": {
-   "en": "Premium has at most %@ main folders.",
-   "de": "Premium hat höchstens %@ Hauptordner.",
-   "fr": "Premium compte au plus %@ dossiers principaux.",
-   "es": "Premium tiene como máximo %@ carpetas principales.",
-   "ru": "В Premium не более %@ основных папок."
-  },
-  "Premium are cel mult %@ notițe nebifate într-un dosar. Cele bifate nu se numără.": {
-   "en": "Premium has at most %@ open notes per folder. Completed ones do not count.",
-   "de": "Premium hat höchstens %@ offene Notizen pro Ordner. Abgehakte zählen nicht.",
-   "fr": "Premium compte au plus %@ notes ouvertes par dossier. Les notes cochées ne comptent pas.",
-   "es": "Premium tiene como máximo %@ notas abiertas por carpeta. Las completadas no cuentan.",
-   "ru": "В Premium не более %@ открытых заметок в папке. Выполненные не считаются."
-  },
-  "Premium are cel mult %@ rezultate în planul pe 10 ani.": {
-   "en": "Premium has up to %@ results in the 10-year plan.",
-   "de": "Premium hat bis zu %@ Ergebnisse im 10-Jahres-Plan.",
-   "fr": "Premium comprend jusqu’à %@ résultats dans le plan sur 10 ans.",
-   "es": "Premium tiene hasta %@ resultados en el plan a 10 años.",
-   "ru": "В Premium до %@ результатов в плане на 10 лет."
-  },
-  "Prioritate": {
-   "en": "Priority",
-   "de": "Priorität",
-   "fr": "Priorité",
-   "es": "Prioridad",
-   "ru": "Приоритет"
-  },
-  "Repetare": {
-   "en": "Repeat",
-   "de": "Wiederholung",
-   "fr": "Répétition",
-   "es": "Repetición",
-   "ru": "Повтор"
-  },
-  "Restante": {
-   "en": "Overdue",
-   "de": "Überfällig",
-   "fr": "En retard",
-   "es": "Atrasadas",
-   "ru": "Просрочено"
-  },
-  "Restaurat": {
-   "en": "Restored",
-   "de": "Wiederhergestellt",
-   "fr": "Restauré",
-   "es": "Restaurado",
-   "ru": "Восстановлено"
-  },
-  "Restaurează": {
-   "en": "Restore",
-   "de": "Wiederherstellen",
-   "fr": "Restaurer",
-   "es": "Restaurar",
-   "ru": "Восстановить"
-  },
-  "Rezultat nou": {
-   "en": "New result",
-   "de": "Neues Ergebnis",
-   "fr": "Nouveau résultat",
-   "es": "Nuevo resultado",
-   "ru": "Новый результат"
-  },
-  "Rezultate": {
-   "en": "Results",
-   "de": "Ergebnisse",
-   "fr": "Résultats",
-   "es": "Resultados",
-   "ru": "Результаты"
-  },
-  "Salvează": {
-   "en": "Save",
-   "de": "Sichern",
-   "fr": "Enregistrer",
-   "es": "Guardar",
-   "ru": "Сохранить"
-  },
-  "Setări": {
-   "en": "Settings",
-   "de": "Einstellungen",
-   "fr": "Réglages",
-   "es": "Ajustes",
-   "ru": "Настройки"
-  },
-  "Subdosar": {
-   "en": "Subfolder",
-   "de": "Unterordner",
-   "fr": "Sous-dossier",
-   "es": "Subcarpeta",
-   "ru": "Подпапка"
-  },
-  "Subdosar nou": {
-   "en": "New subfolder",
-   "de": "Neuer Unterordner",
-   "fr": "Nouveau sous-dossier",
-   "es": "Nueva subcarpeta",
-   "ru": "Новая подпапка"
-  },
-  "Subtask": {
-   "en": "Subtask",
-   "de": "Unteraufgabe",
-   "fr": "Sous-tâche",
-   "es": "Subtarea",
-   "ru": "Подзадача"
-  },
-  "Subtask nou": {
-   "en": "New subtask",
-   "de": "Neue Unteraufgabe",
-   "fr": "Nouvelle sous-tâche",
-   "es": "Nueva subtarea",
-   "ru": "Новая подзадача"
-  },
-  "Sănătate": {
-   "en": "Health",
-   "de": "Gesundheit",
-   "fr": "Santé",
-   "es": "Salud",
-   "ru": "Здоровье"
-  },
-  "Termen": {
-   "en": "Deadline",
-   "de": "Frist",
-   "fr": "Échéance",
-   "es": "Plazo",
-   "ru": "Срок"
-  },
-  "Text": {
-   "en": "Text",
-   "de": "Text",
-   "fr": "Texte",
-   "es": "Texto",
-   "ru": "Текст"
-  },
-  "Titlu": {
-   "en": "Title",
-   "de": "Titel",
-   "fr": "Titre",
-   "es": "Título",
-   "ru": "Название"
-  },
-  "Toată ziua": {
-   "en": "All day",
-   "de": "Ganztägig",
-   "fr": "Toute la journée",
-   "es": "Todo el día",
-   "ru": "Весь день"
-  },
-  "Varianta gratuită are cel mult %@ domenii în planul pe 10 ani.": {
-   "en": "The free version has up to %@ life areas in the 10-year plan.",
-   "de": "Die kostenlose Version hat bis zu %@ Bereiche im 10-Jahres-Plan.",
-   "fr": "La version gratuite comprend jusqu’à %@ domaines dans le plan sur 10 ans.",
-   "es": "La versión gratuita tiene hasta %@ áreas en el plan a 10 años.",
-   "ru": "В бесплатной версии до %@ областей в плане на 10 лет."
-  },
-  "Varianta gratuită are cel mult %@ dosare principale.": {
-   "en": "The free version has at most %@ main folders.",
-   "de": "Die Gratisversion hat höchstens %@ Hauptordner.",
-   "fr": "La version gratuite compte au plus %@ dossiers principaux.",
-   "es": "La versión gratuita tiene como máximo %@ carpetas principales.",
-   "ru": "В бесплатной версии не более %@ основных папок."
-  },
-  "Varianta gratuită are cel mult %@ notițe nebifate într-un dosar. Cele bifate nu se numără.": {
-   "en": "The free version has at most %@ open notes per folder. Completed ones do not count.",
-   "de": "Die Gratisversion hat höchstens %@ offene Notizen pro Ordner. Abgehakte zählen nicht.",
-   "fr": "La version gratuite compte au plus %@ notes ouvertes par dossier. Les notes cochées ne comptent pas.",
-   "es": "La versión gratuita tiene como máximo %@ notas abiertas por carpeta. Las completadas no cuentan.",
-   "ru": "В бесплатной версии не более %@ открытых заметок в папке. Выполненные не считаются."
-  },
-  "Varianta gratuită are cel mult %@ rezultate în planul pe 10 ani.": {
-   "en": "The free version has up to %@ results in the 10-year plan.",
-   "de": "Die kostenlose Version hat bis zu %@ Ergebnisse im 10-Jahres-Plan.",
-   "fr": "La version gratuite comprend jusqu’à %@ résultats dans le plan sur 10 ans.",
-   "es": "La versión gratuita tiene hasta %@ resultados en el plan a 10 años.",
-   "ru": "В бесплатной версии до %@ результатов в плане на 10 лет."
-  },
-  "Viziunea mea": {
-   "en": "My vision",
-   "de": "Meine Vision",
-   "fr": "Ma vision",
-   "es": "Mi visión",
-   "ru": "Моё видение"
-  },
-  "acum": {
-   "en": "now",
-   "de": "jetzt",
-   "fr": "maintenant",
-   "es": "ahora",
-   "ru": "сейчас"
-  },
-  "anual": {
-   "en": "yearly",
-   "de": "jährlich",
-   "fr": "chaque année",
-   "es": "anual",
-   "ru": "ежегодно"
-  },
-  "fără dată": {
-   "en": "no date",
-   "de": "ohne Datum",
-   "fr": "sans date",
-   "es": "sin fecha",
-   "ru": "без даты"
-  },
-  "la fiecare %@": {
-   "en": "every %@",
-   "de": "alle %@",
-   "fr": "tous les %@",
-   "es": "cada %@",
-   "ru": "каждые %@"
-  },
-  "lunar": {
-   "en": "monthly",
-   "de": "monatlich",
-   "fr": "chaque mois",
-   "es": "mensual",
-   "ru": "ежемесячно"
-  },
-  "săptămânal": {
-   "en": "weekly",
-   "de": "wöchentlich",
-   "fr": "chaque semaine",
-   "es": "semanal",
-   "ru": "еженедельно"
-  },
-  "termen depășit cu %@": {
-   "en": "%@ past the deadline",
-   "de": "%@ über dem Termin",
-   "fr": "échéance dépassée : %@",
-   "es": "plazo superado: %@",
-   "ru": "срок прошёл: %@"
-  },
-  "zilnic": {
-   "en": "daily",
-   "de": "täglich",
-   "fr": "chaque jour",
-   "es": "diario",
-   "ru": "ежедневно"
-  },
-  "În dosarul": {
-   "en": "Inside folder",
-   "de": "Im Ordner",
-   "fr": "Dans le dossier",
-   "es": "Dentro de la carpeta",
-   "ru": "В папке"
-  },
-  "În lucru": {
-   "en": "In progress",
-   "de": "In Arbeit",
-   "fr": "En cours",
-   "es": "En curso",
-   "ru": "В работе"
-  },
-  "Închide": {
-   "en": "Close",
-   "de": "Schließen",
-   "fr": "Fermer",
-   "es": "Cerrar",
-   "ru": "Закрыть"
-  },
-  "în grafic": {
-   "en": "on track",
-   "de": "im Plan",
-   "fr": "dans les temps",
-   "es": "al día",
-   "ru": "по графику"
-  },
-  "în urmă cu ~%@": {
-   "en": "~%@ behind",
-   "de": "~%@ im Rückstand",
-   "fr": "~%@ de retard",
-   "es": "retraso de ~%@",
-   "ru": "отстаёт на ~%@"
-  },
-  "în zilele lucrătoare": {
-   "en": "on weekdays",
-   "de": "an Werktagen",
-   "fr": "jours ouvrés",
-   "es": "días laborables",
-   "ru": "по будням"
-  },
-  "Șterge": {
-   "en": "Delete",
-   "de": "Löschen",
-   "fr": "Supprimer",
-   "es": "Eliminar",
-   "ru": "Удалить"
-  },
-  "Șterge dosarul…": {
-   "en": "Delete folder…",
-   "de": "Ordner löschen…",
-   "fr": "Supprimer le dossier…",
-   "es": "Eliminar carpeta…",
-   "ru": "Удалить папку…"
-  },
-  "Ștergi „%@”?": {
-   "en": "Delete “%@”?",
-   "de": "„%@“ löschen?",
-   "fr": "Supprimer « %@ » ?",
-   "es": "¿Eliminar «%@»?",
-   "ru": "Удалить «%@»?"
-  },
-  "„%@” nu mai are obiectiv": {
-   "en": "“%@” no longer has a goal",
-   "de": "„%@“ hat kein Ziel mehr",
-   "fr": "« %@ » n’a plus d’objectif",
-   "es": "«%@» ya no tiene objetivo",
-   "ru": "«%@» больше не связано с целью"
-  },
   "30 de zile": {
    "en": "30 days",
    "de": "30 Tage",
@@ -748,6 +27,13 @@
    "fr": "Vous utilisez des données d’exemple. Rien n’est enregistré.",
    "es": "Estás usando datos de ejemplo. No se guarda nada.",
    "ru": "Вы используете примеры. Ничего не сохраняется."
+  },
+  "Adaugă": {
+   "en": "Add",
+   "de": "Hinzufügen",
+   "fr": "Ajouter",
+   "es": "Añadir",
+   "ru": "Добавить"
   },
   "Aleg paleta finală și export setul de logo-uri.": {
    "en": "Pick the final palette and export the logo set.",
@@ -805,6 +91,13 @@
    "es": "Entrenamiento de maratón",
    "ru": "Подготовка к марафону"
   },
+  "Anulează": {
+   "en": "Cancel",
+   "de": "Abbrechen",
+   "fr": "Annuler",
+   "es": "Cancelar",
+   "ru": "Отмена"
+  },
   "Apple blochează accesul web pentru contul tău, pentru că „Protecție avansată a datelor” e pornită. Oprește-o din Setări iPhone → numele tău → iCloud, apoi intră din nou.": {
    "en": "Apple blocks web access for your account because Advanced Data Protection is on. Turn it off in iPhone Settings → your name → iCloud, then sign in again.",
    "de": "Apple blockiert den Webzugriff für deinen Account, weil der erweiterte Datenschutz aktiv ist. Schalte ihn in iPhone-Einstellungen → dein Name → iCloud aus und melde dich neu an.",
@@ -819,6 +112,13 @@
    "es": "Archivar",
    "ru": "В архив"
   },
+  "Arhivă": {
+   "en": "Archive",
+   "de": "Archiv",
+   "fr": "Archives",
+   "es": "Archivo",
+   "ru": "Архив"
+  },
   "Atașamente": {
    "en": "Attachments",
    "de": "Anhänge",
@@ -832,6 +132,20 @@
    "fr": "Automatique",
    "es": "Automático",
    "ru": "Автоматически"
+  },
+  "Azi": {
+   "en": "Today",
+   "de": "Heute",
+   "fr": "Aujourd’hui",
+   "es": "Hoy",
+   "ru": "Сегодня"
+  },
+  "Bani": {
+   "en": "Money",
+   "de": "Geld",
+   "fr": "Argent",
+   "es": "Dinero",
+   "ru": "Деньги"
   },
   "Bifată": {
    "en": "Done",
@@ -860,6 +174,13 @@
    "fr": "Budget mensuel",
    "es": "Presupuesto mensual",
    "ru": "Бюджет на месяц"
+  },
+  "Carieră": {
+   "en": "Career",
+   "de": "Beruf",
+   "fr": "Carrière",
+   "es": "Carrera",
+   "ru": "Карьера"
   },
   "Casă și familie": {
    "en": "Home & family",
@@ -931,6 +252,20 @@
    "es": "Copia de seguridad",
    "ru": "Резервная копия"
   },
+  "Coș de gunoi": {
+   "en": "Trash",
+   "de": "Papierkorb",
+   "fr": "Corbeille",
+   "es": "Papelera",
+   "ru": "Корзина"
+  },
+  "Coșul e gol.": {
+   "en": "Trash is empty.",
+   "de": "Papierkorb ist leer.",
+   "fr": "La corbeille est vide.",
+   "es": "La papelera está vacía.",
+   "ru": "Корзина пуста."
+  },
   "Cumpăr casa la mare": {
    "en": "Buy a house by the sea",
    "de": "Haus am Meer kaufen",
@@ -945,6 +280,13 @@
    "es": "Comprar un cuaderno",
    "ru": "Купить блокнот"
   },
+  "Căutare": {
+   "en": "Search",
+   "de": "Suche",
+   "fr": "Recherche",
+   "es": "Búsqueda",
+   "ru": "Поиск"
+  },
   "Date de exemplu": {
    "en": "Sample data",
    "de": "Beispieldaten",
@@ -958,6 +300,20 @@
    "fr": "Vos données sont dans votre iCloud. Aucune copie n’est gardée sur cet ordinateur.",
    "es": "Tus datos están en tu iCloud. En este ordenador no queda ninguna copia.",
    "ru": "Данные хранятся в вашем iCloud. На этом компьютере копия не остаётся."
+  },
+  "Dată": {
+   "en": "Date",
+   "de": "Datum",
+   "fr": "Date",
+   "es": "Fecha",
+   "ru": "Дата"
+  },
+  "De făcut": {
+   "en": "To do",
+   "de": "Offen",
+   "fr": "À faire",
+   "es": "Por hacer",
+   "ru": "Сделать"
   },
   "Debifează": {
    "en": "Untick",
@@ -980,6 +336,20 @@
    "es": "Descarga todas tus notas, carpetas y objetivos en un archivo JSON que puedes importar en el iPhone.",
    "ru": "Скачайте все заметки, папки и цели одним файлом JSON, который можно импортировать на iPhone."
   },
+  "Domeniu": {
+   "en": "Life area",
+   "de": "Bereich",
+   "fr": "Domaine",
+   "es": "Área",
+   "ru": "Область"
+  },
+  "Domeniu nou": {
+   "en": "New life area",
+   "de": "Neuer Bereich",
+   "fr": "Nouveau domaine",
+   "es": "Nueva área",
+   "ru": "Новая область"
+  },
   "Domeniu sau obiectiv": {
    "en": "Area or goal",
    "de": "Bereich oder Ziel",
@@ -987,12 +357,33 @@
    "es": "Área u objetivo",
    "ru": "Область или цель"
   },
+  "Dosar": {
+   "en": "Folder",
+   "de": "Ordner",
+   "fr": "Dossier",
+   "es": "Carpeta",
+   "ru": "Папка"
+  },
   "Dosar arhivat": {
    "en": "Folder archived",
    "de": "Ordner archiviert",
    "fr": "Dossier archivé",
    "es": "Carpeta archivada",
    "ru": "Папка в архиве"
+  },
+  "Dosar nou": {
+   "en": "New folder",
+   "de": "Neuer Ordner",
+   "fr": "Nouveau dossier",
+   "es": "Nueva carpeta",
+   "ru": "Новая папка"
+  },
+  "Dosar principal": {
+   "en": "Main folder",
+   "de": "Hauptordner",
+   "fr": "Dossier principal",
+   "es": "Carpeta principal",
+   "ru": "Главная папка"
   },
   "Dosar salvat": {
    "en": "Folder saved",
@@ -1008,6 +399,34 @@
    "es": "Carpeta eliminada",
    "ru": "Папка удалена"
   },
+  "Dosare": {
+   "en": "Folders",
+   "de": "Ordner",
+   "fr": "Dossiers",
+   "es": "Carpetas",
+   "ru": "Папки"
+  },
+  "Dosare arhivate": {
+   "en": "Archived folders",
+   "de": "Archivierte Ordner",
+   "fr": "Dossiers archivés",
+   "es": "Carpetas archivadas",
+   "ru": "Папки в архиве"
+  },
+  "Dosare legate": {
+   "en": "Linked folders",
+   "de": "Verknüpfte Ordner",
+   "fr": "Dossiers liés",
+   "es": "Carpetas vinculadas",
+   "ru": "Связанные папки"
+  },
+  "Dosarul e gol.": {
+   "en": "The folder is empty.",
+   "de": "Der Ordner ist leer.",
+   "fr": "Le dossier est vide.",
+   "es": "La carpeta está vacía.",
+   "ru": "Папка пуста."
+  },
   "Dosarul nu are obiectiv.": {
    "en": "The folder has no goal.",
    "de": "Der Ordner hat kein Ziel.",
@@ -1015,12 +434,61 @@
    "es": "La carpeta no tiene objetivo.",
    "ru": "У папки нет цели."
   },
+  "Duplică": {
+   "en": "Duplicate",
+   "de": "Duplizieren",
+   "fr": "Dupliquer",
+   "es": "Duplicar",
+   "ru": "Дублировать"
+  },
+  "Durată": {
+   "en": "Duration",
+   "de": "Dauer",
+   "fr": "Durée",
+   "es": "Duración",
+   "ru": "Длительность"
+  },
+  "Editează": {
+   "en": "Edit",
+   "de": "Bearbeiten",
+   "fr": "Modifier",
+   "es": "Editar",
+   "ru": "Изменить"
+  },
+  "Editează dosarul": {
+   "en": "Edit folder",
+   "de": "Ordner bearbeiten",
+   "fr": "Modifier le dossier",
+   "es": "Editar carpeta",
+   "ru": "Изменить папку"
+  },
   "Emoji": {
    "en": "Emoji",
    "de": "Emoji",
    "fr": "Emoji",
    "es": "Emoji",
    "ru": "Эмодзи"
+  },
+  "Etape": {
+   "en": "Stages",
+   "de": "Etappen",
+   "fr": "Étapes",
+   "es": "Etapas",
+   "ru": "Этапы"
+  },
+  "Etapă": {
+   "en": "Stage",
+   "de": "Etappe",
+   "fr": "Étape",
+   "es": "Etapa",
+   "ru": "Этап"
+  },
+  "Etichete": {
+   "en": "Tags",
+   "de": "Tags",
+   "fr": "Étiquettes",
+   "es": "Etiquetas",
+   "ru": "Метки"
   },
   "Exportă": {
    "en": "Export",
@@ -1043,6 +511,13 @@
    "es": "Factura del proyecto de marzo",
    "ru": "Счёт за мартовский проект"
   },
+  "Familie": {
+   "en": "Family",
+   "de": "Familie",
+   "fr": "Famille",
+   "es": "Familia",
+   "ru": "Семья"
+  },
   "Fișierele se deschid pe iPhone.": {
    "en": "The files open on the iPhone.",
    "de": "Die Dateien öffnest du auf dem iPhone.",
@@ -1064,6 +539,41 @@
    "es": "Fondo para 6 meses",
    "ru": "Запас на 6 месяцев"
   },
+  "Făcut": {
+   "en": "Done",
+   "de": "Erledigt",
+   "fr": "Fait",
+   "es": "Hecho",
+   "ru": "Готово"
+  },
+  "Făcute": {
+   "en": "Done",
+   "de": "Erledigt",
+   "fr": "Faites",
+   "es": "Hechas",
+   "ru": "Сделано"
+  },
+  "Fără": {
+   "en": "None",
+   "de": "Keine",
+   "fr": "Aucune",
+   "es": "Ninguna",
+   "ru": "Нет"
+  },
+  "Fără dată": {
+   "en": "No date",
+   "de": "Ohne Datum",
+   "fr": "Sans date",
+   "es": "Sin fecha",
+   "ru": "Без даты"
+  },
+  "Fără durată": {
+   "en": "No duration",
+   "de": "Ohne Dauer",
+   "fr": "Sans durée",
+   "es": "Sin duración",
+   "ru": "Без длительности"
+  },
   "Fără legătură. Reîncerc.": {
    "en": "No connection. Retrying.",
    "de": "Keine Verbindung. Neuer Versuch.",
@@ -1071,12 +581,47 @@
    "es": "Sin conexión. Reintentando.",
    "ru": "Нет связи. Повторяю."
   },
+  "Fără memento": {
+   "en": "No reminder",
+   "de": "Keine Erinnerung",
+   "fr": "Pas de rappel",
+   "es": "Sin aviso",
+   "ru": "Без напоминания"
+  },
+  "Fără obiectiv": {
+   "en": "No goal",
+   "de": "Ohne Ziel",
+   "fr": "Sans objectif",
+   "es": "Sin objetivo",
+   "ru": "Без цели"
+  },
+  "Fără titlu": {
+   "en": "Untitled",
+   "de": "Ohne Titel",
+   "fr": "Sans titre",
+   "es": "Sin título",
+   "ru": "Без названия"
+  },
+  "Ieri": {
+   "en": "Yesterday",
+   "de": "Gestern",
+   "fr": "Hier",
+   "es": "Ayer",
+   "ru": "Вчера"
+  },
   "Ieși din demonstrație": {
    "en": "Leave the demo",
    "de": "Demo verlassen",
    "fr": "Quitter la démo",
    "es": "Salir de la demo",
    "ru": "Выйти из демо"
+  },
+  "Inbox gol.": {
+   "en": "Inbox is empty.",
+   "de": "Eingang ist leer.",
+   "fr": "Boîte de réception vide.",
+   "es": "La entrada está vacía.",
+   "ru": "«Входящие» пусты."
   },
   "Intră în DecaStep": {
    "en": "Sign in to DecaStep",
@@ -1099,12 +644,33 @@
    "es": "Abrir mi estudio de diseño",
    "ru": "Открыть дизайн-студию"
   },
+  "Leagă un dosar": {
+   "en": "Link a folder",
+   "de": "Ordner verknüpfen",
+   "fr": "Associer un dossier",
+   "es": "Vincular una carpeta",
+   "ru": "Связать папку"
+  },
+  "Liber": {
+   "en": "Free",
+   "de": "Frei",
+   "fr": "Libre",
+   "es": "Libre",
+   "ru": "Свободно"
+  },
   "Liber financiar, sănătos și prezent pentru familie, cu o muncă de care sunt mândru.": {
    "en": "Financially free, healthy and present for my family, doing work I am proud of.",
    "de": "Finanziell frei, gesund und für meine Familie da, mit Arbeit, auf die ich stolz bin.",
    "fr": "Libre financièrement, en bonne santé, présent pour ma famille, avec un travail dont je suis fier.",
    "es": "Libre económicamente, sano y presente para mi familia, con un trabajo del que me enorgullezco.",
    "ru": "Финансово свободен, здоров, рядом с семьёй и горжусь своей работой."
+  },
+  "Limba aplicației": {
+   "en": "App language",
+   "de": "App-Sprache",
+   "fr": "Langue de l’app",
+   "es": "Idioma de la app",
+   "ru": "Язык приложения"
   },
   "Listă de hoteluri în Florența": {
    "en": "Hotel shortlist for Florence",
@@ -1127,12 +693,47 @@
    "es": "Mes",
    "ru": "Месяц"
   },
+  "Mare": {
+   "en": "High",
+   "de": "Hoch",
+   "fr": "Haute",
+   "es": "Alta",
+   "ru": "Высокий"
+  },
+  "Medie": {
+   "en": "Medium",
+   "de": "Mittel",
+   "fr": "Moyenne",
+   "es": "Media",
+   "ru": "Средний"
+  },
+  "Memento": {
+   "en": "Reminder",
+   "de": "Erinnerung",
+   "fr": "Rappel",
+   "es": "Aviso",
+   "ru": "Напоминание"
+  },
+  "Mică": {
+   "en": "Low",
+   "de": "Niedrig",
+   "fr": "Basse",
+   "es": "Baja",
+   "ru": "Низкий"
+  },
   "Model de contract": {
    "en": "Contract template",
    "de": "Vertragsvorlage",
    "fr": "Modèle de contrat",
    "es": "Modelo de contrato",
    "ru": "Шаблон договора"
+  },
+  "Mutată în coș": {
+   "en": "Moved to Trash",
+   "de": "In den Papierkorb verschoben",
+   "fr": "Placée dans la corbeille",
+   "es": "Movida a la papelera",
+   "ru": "Перемещено в корзину"
   },
   "Mutată în „%@”": {
    "en": "Moved to “%@”",
@@ -1155,6 +756,20 @@
    "es": "Mover las notas a la papelera",
    "ru": "Переместить заметки в корзину"
   },
+  "Mută toate pe azi": {
+   "en": "Move all to today",
+   "de": "Alle auf heute",
+   "fr": "Tout déplacer à aujourd’hui",
+   "es": "Mover todas a hoy",
+   "ru": "Перенести все на сегодня"
+  },
+  "Mâine": {
+   "en": "Tomorrow",
+   "de": "Morgen",
+   "fr": "Demain",
+   "es": "Mañana",
+   "ru": "Завтра"
+  },
   "Nicio etichetă. Scrie #nume într-o notiță.": {
    "en": "No tags yet. Write #name in a note.",
    "de": "Noch keine Tags. Schreib #name in eine Notiz.",
@@ -1175,6 +790,13 @@
    "fr": "Rien ici.",
    "es": "Nada aquí.",
    "ru": "Здесь пусто."
+  },
+  "Nimic găsit.": {
+   "en": "Nothing found.",
+   "de": "Nichts gefunden.",
+   "fr": "Rien trouvé.",
+   "es": "No se encontró nada.",
+   "ru": "Ничего не найдено."
   },
   "Nimic în ziua asta. Scrie mai sus prima notiță.": {
    "en": "Nothing on this day. Write the first note above.",
@@ -1197,6 +819,13 @@
    "es": "Tus notas están en tu iCloud. DecaStep no tiene tu contraseña ni puede leer tus notas.",
    "ru": "Ваши заметки в вашем iCloud. DecaStep не знает ваш пароль и не может прочитать заметки."
   },
+  "Notiță nouă": {
+   "en": "New note",
+   "de": "Neue Notiz",
+   "fr": "Nouvelle note",
+   "es": "Nueva nota",
+   "ru": "Новая заметка"
+  },
   "Notiță nouă în „%@”": {
    "en": "New note in “%@”",
    "de": "Neue Notiz in „%@“",
@@ -1218,12 +847,40 @@
    "es": "No se puede acceder a iCloud ahora. Recarga la página.",
    "ru": "iCloud сейчас недоступен. Обновите страницу."
   },
+  "Nume": {
+   "en": "Name",
+   "de": "Name",
+   "fr": "Nom",
+   "es": "Nombre",
+   "ru": "Название"
+  },
+  "Obiectiv": {
+   "en": "Goal",
+   "de": "Ziel",
+   "fr": "Objectif",
+   "es": "Objetivo",
+   "ru": "Цель"
+  },
+  "Obiective": {
+   "en": "Goals",
+   "de": "Ziele",
+   "fr": "Objectifs",
+   "es": "Objetivos",
+   "ru": "Цели"
+  },
   "Obiective mari în 10 ani.": {
    "en": "Big goals in 10 years.",
    "de": "Große Ziele in 10 Jahren.",
    "fr": "De grands objectifs dans 10 ans.",
    "es": "Grandes metas en 10 años.",
    "ru": "Большие цели через 10 лет."
+  },
+  "Oră": {
+   "en": "Time",
+   "de": "Uhrzeit",
+   "fr": "Heure",
+   "es": "Hora",
+   "ru": "Время"
   },
   "Pantofi noi de alergare": {
    "en": "New running shoes",
@@ -1232,12 +889,40 @@
    "es": "Zapatillas nuevas",
    "ru": "Новые кроссовки"
   },
+  "Pas nou": {
+   "en": "New step",
+   "de": "Neuer Schritt",
+   "fr": "Nouveau pas",
+   "es": "Nuevo paso",
+   "ru": "Новый шаг"
+  },
+  "Pași": {
+   "en": "Steps",
+   "de": "Schritte",
+   "fr": "Pas",
+   "es": "Pasos",
+   "ru": "Шаги"
+  },
   "Pași mici azi.": {
    "en": "Small steps today.",
    "de": "Kleine Schritte heute.",
    "fr": "De petits pas aujourd’hui.",
    "es": "Pequeños pasos hoy.",
    "ru": "Маленькие шаги сегодня."
+  },
+  "Pe ani": {
+   "en": "By year",
+   "de": "Nach Jahren",
+   "fr": "Par année",
+   "es": "Por años",
+   "ru": "По годам"
+  },
+  "Pe domenii": {
+   "en": "By area",
+   "de": "Nach Bereichen",
+   "fr": "Par domaine",
+   "es": "Por áreas",
+   "ru": "По областям"
   },
   "Planifică săptămâna": {
    "en": "Plan the week",
@@ -1252,6 +937,34 @@
    "fr": "Mon plan %@",
    "es": "Mi plan %@",
    "ru": "Мой план %@"
+  },
+  "Premium are cel mult %@ domenii în planul pe 10 ani.": {
+   "en": "Premium has up to %@ life areas in the 10-year plan.",
+   "de": "Premium hat bis zu %@ Bereiche im 10-Jahres-Plan.",
+   "fr": "Premium comprend jusqu’à %@ domaines dans le plan sur 10 ans.",
+   "es": "Premium tiene hasta %@ áreas en el plan a 10 años.",
+   "ru": "В Premium до %@ областей в плане на 10 лет."
+  },
+  "Premium are cel mult %@ dosare principale.": {
+   "en": "Premium has at most %@ main folders.",
+   "de": "Premium hat höchstens %@ Hauptordner.",
+   "fr": "Premium compte au plus %@ dossiers principaux.",
+   "es": "Premium tiene como máximo %@ carpetas principales.",
+   "ru": "В Premium не более %@ основных папок."
+  },
+  "Premium are cel mult %@ notițe nebifate într-un dosar. Cele bifate nu se numără.": {
+   "en": "Premium has at most %@ open notes per folder. Completed ones do not count.",
+   "de": "Premium hat höchstens %@ offene Notizen pro Ordner. Abgehakte zählen nicht.",
+   "fr": "Premium compte au plus %@ notes ouvertes par dossier. Les notes cochées ne comptent pas.",
+   "es": "Premium tiene como máximo %@ notas abiertas por carpeta. Las completadas no cuentan.",
+   "ru": "В Premium не более %@ открытых заметок в папке. Выполненные не считаются."
+  },
+  "Premium are cel mult %@ rezultate în planul pe 10 ani.": {
+   "en": "Premium has up to %@ results in the 10-year plan.",
+   "de": "Premium hat bis zu %@ Ergebnisse im 10-Jahres-Plan.",
+   "fr": "Premium comprend jusqu’à %@ résultats dans le plan sur 10 ans.",
+   "es": "Premium tiene hasta %@ resultados en el plan a 10 años.",
+   "ru": "В Premium до %@ результатов в плане на 10 лет."
   },
   "Primii 5 clienți": {
    "en": "First 5 clients",
@@ -1274,12 +987,47 @@
    "es": "Primer piso alquilado",
    "ru": "Первая сданная квартира"
   },
+  "Prioritate": {
+   "en": "Priority",
+   "de": "Priorität",
+   "fr": "Priorité",
+   "es": "Prioridad",
+   "ru": "Приоритет"
+  },
   "Prânz cu familia": {
    "en": "Lunch with the family",
    "de": "Mittagessen mit der Familie",
    "fr": "Déjeuner en famille",
    "es": "Comida en familia",
    "ru": "Обед с семьёй"
+  },
+  "Repetare": {
+   "en": "Repeat",
+   "de": "Wiederholung",
+   "fr": "Répétition",
+   "es": "Repetición",
+   "ru": "Повтор"
+  },
+  "Restante": {
+   "en": "Overdue",
+   "de": "Überfällig",
+   "fr": "En retard",
+   "es": "Atrasadas",
+   "ru": "Просрочено"
+  },
+  "Restaurat": {
+   "en": "Restored",
+   "de": "Wiederhergestellt",
+   "fr": "Restauré",
+   "es": "Restaurado",
+   "ru": "Восстановлено"
+  },
+  "Restaurează": {
+   "en": "Restore",
+   "de": "Wiederherstellen",
+   "fr": "Restaurer",
+   "es": "Restaurar",
+   "ru": "Восстановить"
   },
   "Revino cu un mesaj despre logo": {
    "en": "Follow up about the logo",
@@ -1295,6 +1043,13 @@
    "es": "Resultado",
    "ru": "Результат"
   },
+  "Rezultat nou": {
+   "en": "New result",
+   "de": "Neues Ergebnis",
+   "fr": "Nouveau résultat",
+   "es": "Nuevo resultado",
+   "ru": "Новый результат"
+  },
   "Rezultat nou în %@": {
    "en": "New result in %@",
    "de": "Neues Ergebnis in %@",
@@ -1302,12 +1057,26 @@
    "es": "Nuevo resultado en %@",
    "ru": "Новый результат в %@"
   },
+  "Rezultate": {
+   "en": "Results",
+   "de": "Ergebnisse",
+   "fr": "Résultats",
+   "es": "Resultados",
+   "ru": "Результаты"
+  },
   "Reînnoire pașaport": {
    "en": "Passport renewal",
    "de": "Reisepass verlängern",
    "fr": "Renouveler le passeport",
    "es": "Renovar el pasaporte",
    "ru": "Обновить паспорт"
+  },
+  "Salvează": {
+   "en": "Save",
+   "de": "Sichern",
+   "fr": "Enregistrer",
+   "es": "Guardar",
+   "ru": "Сохранить"
   },
   "Scoate data": {
    "en": "Remove date",
@@ -1358,6 +1127,13 @@
    "es": "Media maratón",
    "ru": "Полумарафон"
   },
+  "Setări": {
+   "en": "Settings",
+   "de": "Einstellungen",
+   "fr": "Réglages",
+   "es": "Ajustes",
+   "ru": "Настройки"
+  },
   "Sincronizat": {
    "en": "Synced",
    "de": "Synchronisiert",
@@ -1407,6 +1183,20 @@
    "es": "Caso de estudio para el portfolio",
    "ru": "Кейс для портфолио"
   },
+  "Subdosar": {
+   "en": "Subfolder",
+   "de": "Unterordner",
+   "fr": "Sous-dossier",
+   "es": "Subcarpeta",
+   "ru": "Подпапка"
+  },
+  "Subdosar nou": {
+   "en": "New subfolder",
+   "de": "Neuer Unterordner",
+   "fr": "Nouveau sous-dossier",
+   "es": "Nueva subcarpeta",
+   "ru": "Новая подпапка"
+  },
   "Subdosare": {
    "en": "Subfolders",
    "de": "Unterordner",
@@ -1414,12 +1204,33 @@
    "es": "Subcarpetas",
    "ru": "Подпапки"
   },
+  "Subtask": {
+   "en": "Subtask",
+   "de": "Unteraufgabe",
+   "fr": "Sous-tâche",
+   "es": "Subtarea",
+   "ru": "Подзадача"
+  },
+  "Subtask nou": {
+   "en": "New subtask",
+   "de": "Neue Unteraufgabe",
+   "fr": "Nouvelle sous-tâche",
+   "es": "Nueva subtarea",
+   "ru": "Новая подзадача"
+  },
   "Sună la bancă pentru credit": {
    "en": "Call the bank about the mortgage",
    "de": "Bank wegen Kredit anrufen",
    "fr": "Appeler la banque pour le prêt",
    "es": "Llamar al banco por la hipoteca",
    "ru": "Позвонить в банк об ипотеке"
+  },
+  "Sănătate": {
+   "en": "Health",
+   "de": "Gesundheit",
+   "fr": "Santé",
+   "es": "Salud",
+   "ru": "Здоровье"
   },
   "Săptămâna trecută": {
    "en": "Previous week",
@@ -1449,12 +1260,40 @@
    "es": "Tema",
    "ru": "Тема"
   },
+  "Termen": {
+   "en": "Deadline",
+   "de": "Frist",
+   "fr": "Échéance",
+   "es": "Plazo",
+   "ru": "Срок"
+  },
+  "Text": {
+   "en": "Text",
+   "de": "Text",
+   "fr": "Texte",
+   "es": "Texto",
+   "ru": "Текст"
+  },
+  "Titlu": {
+   "en": "Title",
+   "de": "Titel",
+   "fr": "Titre",
+   "es": "Título",
+   "ru": "Название"
+  },
   "Toate notițele de aici contează pentru acest obiectiv.": {
    "en": "Every note here counts toward this goal.",
    "de": "Alle Notizen hier zählen für dieses Ziel.",
    "fr": "Toutes les notes d’ici comptent pour cet objectif.",
    "es": "Todas las notas de aquí cuentan para este objetivo.",
    "ru": "Все заметки здесь идут в зачёт этой цели."
+  },
+  "Toată ziua": {
+   "en": "All day",
+   "de": "Ganztägig",
+   "fr": "Toute la journée",
+   "es": "Todo el día",
+   "ru": "Весь день"
   },
   "Toți anii": {
    "en": "All years",
@@ -1498,6 +1337,34 @@
    "es": "Viaje a Italia",
    "ru": "Поездка в Италию"
   },
+  "Varianta gratuită are cel mult %@ domenii în planul pe 10 ani.": {
+   "en": "The free version has up to %@ life areas in the 10-year plan.",
+   "de": "Die kostenlose Version hat bis zu %@ Bereiche im 10-Jahres-Plan.",
+   "fr": "La version gratuite comprend jusqu’à %@ domaines dans le plan sur 10 ans.",
+   "es": "La versión gratuita tiene hasta %@ áreas en el plan a 10 años.",
+   "ru": "В бесплатной версии до %@ областей в плане на 10 лет."
+  },
+  "Varianta gratuită are cel mult %@ dosare principale.": {
+   "en": "The free version has at most %@ main folders.",
+   "de": "Die Gratisversion hat höchstens %@ Hauptordner.",
+   "fr": "La version gratuite compte au plus %@ dossiers principaux.",
+   "es": "La versión gratuita tiene como máximo %@ carpetas principales.",
+   "ru": "В бесплатной версии не более %@ основных папок."
+  },
+  "Varianta gratuită are cel mult %@ notițe nebifate într-un dosar. Cele bifate nu se numără.": {
+   "en": "The free version has at most %@ open notes per folder. Completed ones do not count.",
+   "de": "Die Gratisversion hat höchstens %@ offene Notizen pro Ordner. Abgehakte zählen nicht.",
+   "fr": "La version gratuite compte au plus %@ notes ouvertes par dossier. Les notes cochées ne comptent pas.",
+   "es": "La versión gratuita tiene como máximo %@ notas abiertas por carpeta. Las completadas no cuentan.",
+   "ru": "В бесплатной версии не более %@ открытых заметок в папке. Выполненные не считаются."
+  },
+  "Varianta gratuită are cel mult %@ rezultate în planul pe 10 ani.": {
+   "en": "The free version has up to %@ results in the 10-year plan.",
+   "de": "Die kostenlose Version hat bis zu %@ Ergebnisse im 10-Jahres-Plan.",
+   "fr": "La version gratuite comprend jusqu’à %@ résultats dans le plan sur 10 ans.",
+   "es": "La versión gratuita tiene hasta %@ resultados en el plan a 10 años.",
+   "ru": "В бесплатной версии до %@ результатов в плане на 10 лет."
+  },
   "Verifică contrastul pe mobil": {
    "en": "Check the contrast on mobile",
    "de": "Kontrast auf dem Handy prüfen",
@@ -1505,12 +1372,33 @@
    "es": "Comprobar el contraste en el móvil",
    "ru": "Проверить контраст на телефоне"
   },
+  "Viziunea mea": {
+   "en": "My vision",
+   "de": "Meine Vision",
+   "fr": "Ma vision",
+   "es": "Mi visión",
+   "ru": "Моё видение"
+  },
   "Zi": {
    "en": "Day",
    "de": "Tag",
    "fr": "Jour",
    "es": "Día",
    "ru": "День"
+  },
+  "acum": {
+   "en": "now",
+   "de": "jetzt",
+   "fr": "maintenant",
+   "es": "ahora",
+   "ru": "сейчас"
+  },
+  "anual": {
+   "en": "yearly",
+   "de": "jährlich",
+   "fr": "chaque année",
+   "es": "anual",
+   "ru": "ежегодно"
   },
   "anul acesta": {
    "en": "this year",
@@ -1540,12 +1428,33 @@
    "es": "de",
    "ru": "из"
   },
+  "fără dată": {
+   "en": "no date",
+   "de": "ohne Datum",
+   "fr": "sans date",
+   "es": "sin fecha",
+   "ru": "без даты"
+  },
   "fără termen": {
    "en": "no deadline",
    "de": "ohne Frist",
    "fr": "sans échéance",
    "es": "sin plazo",
    "ru": "без срока"
+  },
+  "la fiecare %@": {
+   "en": "every %@",
+   "de": "alle %@",
+   "fr": "tous les %@",
+   "es": "cada %@",
+   "ru": "каждые %@"
+  },
+  "lunar": {
+   "en": "monthly",
+   "de": "monatlich",
+   "fr": "chaque mois",
+   "es": "mensual",
+   "ru": "ежемесячно"
   },
   "ofertă": {
    "en": "offer",
@@ -1568,12 +1477,47 @@
    "es": "separadas por comas",
    "ru": "через запятую"
   },
+  "săptămânal": {
+   "en": "weekly",
+   "de": "wöchentlich",
+   "fr": "chaque semaine",
+   "es": "semanal",
+   "ru": "еженедельно"
+  },
+  "termen depășit cu %@": {
+   "en": "%@ past the deadline",
+   "de": "%@ über dem Termin",
+   "fr": "échéance dépassée : %@",
+   "es": "plazo superado: %@",
+   "ru": "срок прошёл: %@"
+  },
   "tot anul": {
    "en": "whole year",
    "de": "ganzes Jahr",
    "fr": "toute l’année",
    "es": "todo el año",
    "ru": "весь год"
+  },
+  "zilnic": {
+   "en": "daily",
+   "de": "täglich",
+   "fr": "chaque jour",
+   "es": "diario",
+   "ru": "ежедневно"
+  },
+  "În dosarul": {
+   "en": "Inside folder",
+   "de": "Im Ordner",
+   "fr": "Dans le dossier",
+   "es": "Dentro de la carpeta",
+   "ru": "В папке"
+  },
+  "În lucru": {
+   "en": "In progress",
+   "de": "In Arbeit",
+   "fr": "En cours",
+   "es": "En curso",
+   "ru": "В работе"
   },
   "În notițe, dosare, etichete": {
    "en": "In notes, folders, tags",
@@ -1596,12 +1540,61 @@
    "es": "Empieza por un área de la vida: familia, carrera, salud, dinero.",
    "ru": "Начните с области жизни: семья, карьера, здоровье, деньги."
   },
+  "Închide": {
+   "en": "Close",
+   "de": "Schließen",
+   "fr": "Fermer",
+   "es": "Cerrar",
+   "ru": "Закрыть"
+  },
   "Întunecată": {
    "en": "Dark",
    "de": "Dunkel",
    "fr": "Sombre",
    "es": "Oscuro",
    "ru": "Тёмная"
+  },
+  "în grafic": {
+   "en": "on track",
+   "de": "im Plan",
+   "fr": "dans les temps",
+   "es": "al día",
+   "ru": "по графику"
+  },
+  "în urmă cu ~%@": {
+   "en": "~%@ behind",
+   "de": "~%@ im Rückstand",
+   "fr": "~%@ de retard",
+   "es": "retraso de ~%@",
+   "ru": "отстаёт на ~%@"
+  },
+  "în zilele lucrătoare": {
+   "en": "on weekdays",
+   "de": "an Werktagen",
+   "fr": "jours ouvrés",
+   "es": "días laborables",
+   "ru": "по будням"
+  },
+  "Șterge": {
+   "en": "Delete",
+   "de": "Löschen",
+   "fr": "Supprimer",
+   "es": "Eliminar",
+   "ru": "Удалить"
+  },
+  "Șterge dosarul…": {
+   "en": "Delete folder…",
+   "de": "Ordner löschen…",
+   "fr": "Supprimer le dossier…",
+   "es": "Eliminar carpeta…",
+   "ru": "Удалить папку…"
+  },
+  "Ștergi „%@”?": {
+   "en": "Delete “%@”?",
+   "de": "„%@“ löschen?",
+   "fr": "Supprimer « %@ » ?",
+   "es": "¿Eliminar «%@»?",
+   "ru": "Удалить «%@»?"
   },
   "Șters": {
    "en": "Deleted",
@@ -1630,6 +1623,13 @@
    "fr": "« %@ » est relié à l’objectif",
    "es": "«%@» está vinculada al objetivo",
    "ru": "«%@» связана с целью"
+  },
+  "„%@” nu mai are obiectiv": {
+   "en": "“%@” no longer has a goal",
+   "de": "„%@“ hat kein Ziel mehr",
+   "fr": "« %@ » n’a plus d’objectif",
+   "es": "«%@» ya no tiene objetivo",
+   "ru": "«%@» больше не связано с целью"
   }
  },
  "n": {
