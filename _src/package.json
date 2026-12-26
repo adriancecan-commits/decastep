@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"scene":"esbuild scene.js --bundle --minify --format=esm --legal-comments=eof --outfile=../assets/scene.min.js"},"dependencies":{"three":"0.188.0","esbuild":"0.28.2"}}

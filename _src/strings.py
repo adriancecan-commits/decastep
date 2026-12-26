@@ -131,3 +131,30 @@ G=[
 1:["Save the down payment","Strâng avansul","Anzahlung sparen","Réunir l’apport","Ahorrar la entrada","Накопить на взнос"],
 6:["Buy a house by the sea","Cumpăr casa la mare","Haus am Meer kaufen","Acheter la maison à la mer","Comprar la casa junto al mar","Купить дом у моря"]}),
 ]
+
+S.update({
+"get":["Get the app","Descarcă aplicația","App laden","Obtenir l’app","Descargar","Скачать"],
+"hint":["Scroll to climb","Derulează ca să urci","Scrolle, um hochzusteigen","Faites défiler pour monter","Desliza para subir","Листайте, чтобы подняться"],
+"next":["Next result","Următorul rezultat","Nächstes Ergebnis","Prochain résultat","Siguiente resultado","Следующий результат"],
+"dh":["Tick a note. Watch the plan move.","Bifează o notiță. Vezi cum se mișcă planul.","Hak eine Notiz ab. Sieh, wie sich der Plan bewegt.","Cochez une note. Regardez le plan avancer.","Marca una nota. Mira cómo avanza el plan.","Отметьте заметку. Смотрите, как движется план."],
+"dp":["Try it right here. Every note below is a step toward one of three results.","Încearcă chiar aici. Fiecare notiță de mai jos e un pas spre unul dintre cele trei rezultate.","Probier es gleich hier. Jede Notiz ist ein Schritt zu einem von drei Ergebnissen.","Essayez ici même. Chaque note est une étape vers l’un des trois résultats.","Pruébalo aquí mismo. Cada nota es un paso hacia uno de los tres resultados.","Попробуйте прямо здесь. Каждая заметка — шаг к одному из трёх результатов."],
+"of":["{a} of {b} steps","{a} din {b} pași","{a} von {b} Schritten","{a} étapes sur {b}","{a} de {b} pasos","{a} из {b} шагов"],
+"won":["Result achieved","Rezultat atins","Ergebnis erreicht","Résultat atteint","Resultado logrado","Результат достигнут"],
+"again":["Start again","Ia-o de la capăt","Von vorn","Recommencer","Empezar de nuevo","Начать заново"],
+"qh":["Write it the way you say it","Scrie cum vorbești","Schreib, wie du sprichst","Écrivez comme vous parlez","Escribe como hablas","Пишите так, как говорите"],
+"qp":["DecaStep picks out the day, the hour and the person, in all six languages.","DecaStep recunoaște singură ziua, ora și persoana, în toate cele șase limbi.","DecaStep erkennt Tag, Uhrzeit und Person, in allen sechs Sprachen.","DecaStep repère le jour, l’heure et la personne, dans les six langues.","DecaStep reconoce el día, la hora y la persona, en los seis idiomas.","DecaStep сам находит день, время и человека на всех шести языках."],
+"left":["left","rămase","übrig","restantes","restantes","осталось"],
+"imp":["Imported","Importat","Importiert","Importé","Importado","Импортировано"],
+})
+D2=[["Send the proposal to Anna","Trimite oferta către Anna","Angebot an Anna senden","Envoyer l’offre à Anna","Enviar la propuesta a Anna","Отправить предложение Анне"],
+["Stretching, 20 min","Stretching, 20 min","Dehnen, 20 Min.","Étirements, 20 min","Estiramientos, 20 min","Растяжка, 20 мин"],
+["Move money to savings","Pune bani în contul de economii","Geld aufs Sparkonto legen","Virer de l’argent sur l’épargne","Pasar dinero al ahorro","Перевести деньги в накопления"]]
+TREE=[["Design studio","Studio de design","Designstudio","Studio de design","Estudio de diseño","Дизайн-студия"],["Clients","Clienți","Kunden","Clients","Clientes","Клиенты"],["Anna","Anna","Anna","Anna","Anna","Анна"]]
+G[2][1][10]=["Every summer by the sea","Fiecare vară la mare","Jeder Sommer am Meer","Chaque été à la mer","Cada verano junto al mar","Каждое лето у моря"]
+# quick entry: d = day, t = time, p = person
+P=[[[["Tomorrow","d"],["at 10:00","t"],["call",""],["@Anna","p"]],[["Friday","f"],["at 18:00","t"],["dinner with",""],["@Leo","p"]]],
+[[["Mâine","d"],["la 10:00","t"],["sună",""],["@Anna","p"]],[["Vineri","f"],["la 18:00","t"],["cină cu",""],["@Leo","p"]]],
+[[["Morgen","d"],["um 10:00","t"],["anrufen",""],["@Anna","p"]],[["Freitag","f"],["um 18:00","t"],["Essen mit",""],["@Leo","p"]]],
+[[["Demain","d"],["à 10:00","t"],["appeler",""],["@Anna","p"]],[["Vendredi","f"],["à 18:00","t"],["dîner avec",""],["@Leo","p"]]],
+[[["Mañana","d"],["a las 10:00","t"],["llamar a",""],["@Anna","p"]],[["Viernes","f"],["a las 18:00","t"],["cena con",""],["@Leo","p"]]],
+[[["Завтра","d"],["в 10:00","t"],["позвонить",""],["@Anna","p"]],[["В пятницу","f"],["в 18:00","t"],["ужин с",""],["@Leo","p"]]]]
