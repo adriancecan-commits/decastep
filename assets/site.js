@@ -22,7 +22,7 @@ $$(".goals button").forEach((b,n,all)=>b.onclick=()=>{goal=n;all.forEach(x=>x.se
 function target(){const r=climb.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));if(p<.1)return -1+p/.1;const q=cl((p-.1)/.86)*10,i=Math.floor(q);return i+sm(cl((q-i-.2)/.8))}
 async function climbOn(){
   if(still||!window.WebGL2RenderingContext)throw 0;
-  const [m]=await Promise.all([import("/assets/scene.min.js"),document.fonts.load("600 100px Geologica","2036 Сăș")]);
+  const [m]=await Promise.all([import("/assets/scene.min.js?v=4"),document.fonts.load("600 100px Geologica","2036 Сăș")]);
   scene=m.start($("canvas",climb),[D.today,...Array.from({length:10},(_,i)=>String(2027+i))]);scene.goals(keys());
   let on=true,last=0,slow=0;see([climb],e=>{if(e.isIntersecting&&!on){on=true;requestAnimationFrame(tick)}else on=e.isIntersecting});
   s=target();

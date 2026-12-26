@@ -43,10 +43,10 @@ export function start(canvas,labels){
     const a=-q*A,y=q*H;
     px+=(mx-px)*.06;py+=(my-py)*.06;
     // three.js: rotation.y=-i*A puts the outer end of step i at angle +i*A in xz
-    const th=q*A-.42+intro*1.25+(still?0:px*.09),R=mix(tall?14.5:9.3,tall?33:19.5,intro);
+    const th=q*A-.42+intro*1.25+(still?0:px*.09),R=mix(tall?14.5:9.3,tall?36:19.5,intro);
     v.set(Math.cos(th)*R,y+mix(2.05,4.2,intro)+py*-.25,Math.sin(th)*R);cam.position.copy(v);
     look.set(Math.cos(q*A)*1.7*(1-intro),mix(y+.35,3.6,intro),Math.sin(q*A)*1.7*(1-intro));cam.lookAt(look);
-    const ox=tall?0:-mix(.2,.235,intro)*W*wide,oy=tall?mix(.02,-.262,intro)*Hh:0;cam.setViewOffset(W,Hh,ox,oy,W,Hh);
+    const ox=tall?0:-mix(.2,.235,intro)*W*wide,oy=tall?mix(.02,-.277,intro)*Hh:0;cam.setViewOffset(W,Hh,ox,oy,W,Hh);
     steps.forEach((S,n)=>{const gs=tall?Math.max(.001,mix(sm(cl((q+1.75-n)*1.6)),1,sm(cl(intro*1.6)))):1;S.G.scale.setScalar(gs);const on=cl(q-n+1.02)*1,K=intro>0?mix(on,n/10*.4+.6,intro):on;S.m.color.copy(dark).lerp(cols[n],sm(K));S.tm.opacity=mix(.28,1,K);S.tm.color.set((n===0||n>8)&&K>.5?"#14161A":"#ffffff");const gl=goals.has(n)?1:0;S.on+=(gl-S.on)*(still?1:.12);S.em.opacity=S.on*mix(.5,1,on)});
     for(let n=0;n<N;n++)for(let j=0;j<per;j++){const d=cl((q-n-.12-j*.13)*5),[x,z,ro]=spots[n*per+j],an=n*A,rr=x+j*.02,lz=z;o.position.set(Math.cos(an)*rr-Math.sin(an)*lz,n*H+.3+j*.03+(1-d)*1.1,Math.sin(an)*rr+Math.cos(an)*lz);o.rotation.set(0,ro-an,0);o.scale.setScalar(Math.max(d,.0001));o.updateMatrix();notes.setMatrixAt(n*per+j,o.matrix)}notes.instanceMatrix.needsUpdate=true;
     const hop=Math.sin(Math.PI*fr)*.75,bob=still?0:Math.sin(time*.0016)*.035,na=q*A;

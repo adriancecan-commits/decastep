@@ -58,7 +58,7 @@ def page(k,l):
 <meta property="og:image" content="{BASE}assets/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -107,7 +107,7 @@ def page(k,l):
 </main>
 <footer><span>© 2026 Andrian Cecan, {t("place")}</span><a href="/privacy.html">{t("privacy")}</a><a href="{EULA}">{t("terms")}</a><a href="mailto:{MAIL}">{MAIL}</a></footer>
 <script type="application/json" id="data">{data}</script>
-<script type="module" src="/assets/site.js"></script>
+<script type="module" src="/assets/site.js?v=4"></script>
 </body>
 </html>
 '''
@@ -116,7 +116,7 @@ for k,l in enumerate(L):
     d=OUT if l=="en" else os.path.join(OUT,l); os.makedirs(d,exist_ok=True)
     open(os.path.join(d,"index.html"),"w").write(page(k,l))
 os.makedirs(OUT+"/assets",exist_ok=True)
-open(OUT+"/assets/site.css","w").write(css)
+open(OUT+"/assets/site.css?v=4","w").write(css)
 shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),"site.js"),OUT+"/assets/site.js")
 open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{BASE.rstrip('/')}{path(l)}</loc></url>" for l in L)+f"<url><loc>{BASE}privacy.html</loc></url></urlset>\n")
 open(OUT+"/robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")

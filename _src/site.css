@@ -34,7 +34,8 @@ h2{font-size:clamp(1.85rem,3.5vw,3.2rem);line-height:1.08}
 .btn:hover{background:#2b2f37}
 
 .climb{position:relative;height:680vh;background:#0B0D10;color:#fff}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0B0D10 url(/assets/climb-wide.jpg) center/cover}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0B0D10}
+.flat .stage{background:#0B0D10 url(/assets/climb-wide.jpg) center/cover}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s}
 .live .stage canvas{opacity:1}
 .intro{position:absolute;left:var(--gut);top:50%;transform:translateY(-52%);width:min(49vw,800px)}
@@ -182,7 +183,7 @@ footer span{margin-right:auto}
 }
 @media(max-aspect-ratio:95/100){
  .climb{height:560vh}
- .stage{background-image:url(/assets/climb-tall.jpg)}
+ .flat .stage{background-image:url(/assets/climb-tall.jpg)}
  .intro{top:88px;transform:none;width:auto;right:var(--gut)}
  .up .intro{transform:translateY(-30px)}
  .cap{top:84px;transform:none;width:auto;right:var(--gut)}
