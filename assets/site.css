@@ -30,11 +30,15 @@ h2{font-size:clamp(1.85rem,3.5vw,3.2rem);line-height:1.08}
 .lang [aria-current]{font-weight:650}
 .get{background:var(--sun);color:var(--ink);text-decoration:none;font-weight:600;padding:9px 16px;white-space:nowrap}
 .get:hover{background:#fff}
+.login{color:#fff;text-decoration:none;font-weight:600;padding:7px 16px;border:2px solid rgba(255,255,255,.55);white-space:nowrap}
+.login:hover{background:#fff;color:var(--ink);border-color:#fff}
+.login+.get{margin-left:-12px}
 .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:17px 26px}
 .btn:hover{background:#2b2f37}
 
 .climb{position:relative;height:680vh;background:#0B0D10;color:#fff}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0B0D10 url(/assets/climb-wide.jpg) center/cover}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0B0D10}
+.flat .stage{background:#0B0D10 url(/assets/climb-wide.jpg) center/cover}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s}
 .live .stage canvas{opacity:1}
 .intro{position:absolute;left:var(--gut);top:50%;transform:translateY(-52%);width:min(49vw,800px)}
@@ -182,7 +186,7 @@ footer span{margin-right:auto}
 }
 @media(max-aspect-ratio:95/100){
  .climb{height:560vh}
- .stage{background-image:url(/assets/climb-tall.jpg)}
+ .flat .stage{background-image:url(/assets/climb-tall.jpg)}
  .intro{top:88px;transform:none;width:auto;right:var(--gut)}
  .up .intro{transform:translateY(-30px)}
  .cap{top:84px;transform:none;width:auto;right:var(--gut)}
@@ -194,7 +198,8 @@ footer span{margin-right:auto}
  .intro h1{font-size:clamp(1.8rem,8.4vw,4rem);line-height:1.04}
  .intro .lead{margin:14px 0 18px}
 }
-@media(max-width:560px){.lang .full{display:none}.lang .code{display:inline}.trio{grid-template-columns:1fr}.trio>div{min-height:470px}th,td{padding:13px 10px}thead th{font-size:1rem}.goals button{padding:9px 11px;font-size:.92rem}.brand{font-size:1rem}.lang summary{font-size:.95rem}.get{padding:8px 11px;font-size:.92rem}}
+@media(max-width:560px){.lang .full{display:none}.lang .code{display:inline}.trio{grid-template-columns:1fr}.trio>div{min-height:470px}th,td{padding:13px 10px}thead th{font-size:1rem}.goals button{padding:9px 11px;font-size:.92rem}.brand{font-size:1rem}.lang summary{font-size:.95rem}.get{padding:8px 11px;font-size:.92rem}.login{padding:6px 11px;font-size:.92rem}.login+.get{margin-left:-6px}}
+@media(max-width:480px){.top .get{display:none}}
 @media(max-width:360px){.brand span{display:none}table{font-size:.88rem}td{font-size:.95rem}th,td{padding:12px 7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{transition:none!important;animation:none!important}}
 .legal{max-width:780px;padding:110px var(--gut) 90px}.legal h1{font-size:clamp(2rem,4vw,3rem)}.legal h2{font-size:1.3rem;letter-spacing:-.01em;margin:38px 0 8px}.legal .muted{color:var(--soft);margin-top:12px}.legal .card{background:var(--pine);color:#fff;padding:20px 24px;margin-top:26px;box-shadow:inset 0 2px 0 rgba(255,255,255,.35)}.legal ul{padding-left:1.2em}

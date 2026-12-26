@@ -251,7 +251,7 @@ const theme = () => { const t = store.get("theme"); if (t) document.documentElem
 const gate = h => { $("#gate").hidden = false; app.hidden = true; $("#gmsg").innerHTML = h };
 function shell() { $("#gate").hidden = true; app.hidden = false; dataIn = true; V.v = store.get("last") === "week" ? "week" : "day"; render() }
 async function boot() {
-  theme(); await setLang(store.get("lang") || (navigator.languages || []).map(x => x.slice(0, 2)).find(x => LANGS[x]) || "en"); document.documentElement.lang = L(); $$("[data-t]").forEach(e => e.textContent = T(e.dataset.t));
+  theme(); await setLang(store.get("lang") || [new URLSearchParams(location.search).get("lang")].find(x => LANGS[x]) || (navigator.languages || []).map(x => x.slice(0, 2)).find(x => LANGS[x]) || "en"); document.documentElement.lang = L(); $$("[data-t]").forEach(e => e.textContent = T(e.dataset.t));
   if (new URLSearchParams(location.search).has("demo")) { isDemo = true; status = "demo"; S = demo(T); C.kids(S, null).slice(0, 1).forEach(d => U.open.add(d.id)); return shell() }
   if (!ready()) return gate(`<p>${T("Conectarea la iCloud nu e pornită încă. Până atunci poți încerca aplicația cu date de exemplu.")}</p>`);
   const keep = $("#keepme"); keep.checked = store.get("keep") !== "0"; keep.parentElement.hidden = false; keep.onchange = () => { store.set("keep", keep.checked ? "1" : "0"); location.reload() };

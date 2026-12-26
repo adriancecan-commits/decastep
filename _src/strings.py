@@ -133,6 +133,7 @@ G=[
 ]
 
 S.update({
+"login":["Log in","Login","Anmelden","Connexion","Entrar","Войти"],
 "get":["Get the app","Descarcă aplicația","App laden","Obtenir l’app","Descargar","Скачать"],
 "hint":["Scroll to climb","Derulează ca să urci","Scrolle, um hochzusteigen","Faites défiler pour monter","Desliza para subir","Листайте, чтобы подняться"],
 "next":["Next result","Următorul rezultat","Nächstes Ergebnis","Prochain résultat","Siguiente resultado","Следующий результат"],
