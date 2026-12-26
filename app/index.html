@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>DecaStep</title>
+<meta name="theme-color" content="#F4F5F7" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0D0E10" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="/assets/icon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="gate" hidden>
+<div class="im"><div class="logo"><img src="/assets/icon-180.png" alt="">DecaStep</div><h1><span data-t="Pași mici azi."></span><span data-t="Obiective mari în 10 ani."></span></h1></div>
+<main class="lg"><h2 data-t="Intră în DecaStep"></h2><p data-t="Folosește contul Apple de pe iPhone și găsești aici aceleași notițe, dosare și obiective."></p>
+<div id="apple-in"></div><label hidden><input type="checkbox" id="keepme"><span data-t="Ține-mă minte pe acest calculator"></span></label>
+<div id="gmsg" role="status"></div><button class="bt" data-a="demo" data-t="Încearcă cu date de exemplu"></button>
+<p class="nt" data-t="Notițele tale stau în iCloud-ul tău. DecaStep nu are parola ta și nu îți poate citi notițele."></p></main>
+</div>
+<div id="app" class="app" hidden><button id="burger" data-a="nav" aria-label="Meniu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div id="veil"></div><aside id="side"></aside><main id="main"></main><section id="ed"></section></div>
+<div id="keep" hidden><div id="apple-out"></div></div>
+<div id="toast" role="status"></div><dialog id="dlg"></dialog>
+<script type="module" src="ui.js"></script>
+</body>
+</html>
